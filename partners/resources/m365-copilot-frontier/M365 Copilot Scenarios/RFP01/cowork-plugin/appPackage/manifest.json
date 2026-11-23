@@ -1,13 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.29/MicrosoftTeams.schema.json",
   "manifestVersion": "1.29",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "id": "35f0d560-1f47-4e70-b115-980f61cb1734",
   "developer": {
     "name": "Frontier Consultancy",
-    "websiteUrl": "https://github.com/JW-Sthlm/frontier-consultancy-kit",
-    "privacyUrl": "https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/SECURITY.md",
-    "termsOfUseUrl": "https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/LICENSE.md"
+    "websiteUrl": "https://github.com/microsoft/FrontierConsultancy",
+    "privacyUrl": "https://www.microsoft.com/en-us/privacy/data-privacy-notice",
+    "termsOfUseUrl": "https://www.microsoft.com/en-us/servicesagreement"
   },
   "name": {
     "short": "FC RFP Processing",
