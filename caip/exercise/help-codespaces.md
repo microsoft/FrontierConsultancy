@@ -2,11 +2,11 @@
 
 Use this when your work laptop will not let you install Node, global npm, or the Copilot CLI itself, or when you forgot the prep and the workshop starts in five minutes.
 
-## One click
+## Open a Codespace
 
-**[Open the exercise in a Codespace →](https://codespaces.new/JW-Sthlm/frontier-consultancy-kit?quickstart=1)**
+On the repository page, select **Code → Codespaces**, then choose **Create codespace on the default branch**.
 
-What happens after the click:
+What happens next:
 
 1. GitHub asks you to sign in (use a **personal** account, not your work account - work accounts often inherit policies that block what we are about to do).
 2. You see a *"Create codespace"* page. Click **Create new codespace**. Defaults are fine.

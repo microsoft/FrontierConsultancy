@@ -13,7 +13,7 @@ Start with the [value capture and pricing exercise](exercise/value-capture-and-p
 
 ## Pricing strategies exercise: Invoice Processing
 
-Explore pricing strategies for a fictitious Invoice Processing solution using the [case-study presentation](https://jw-sthlm.github.io/frontier-consultancy-kit/business/exercise/deck/Pricing%20strategies%20-%20Invoice%20Processing%20case%20study.pptx). Compare cost-plus, subscription, output-based, outcome-based, and hybrid proposals. Recommend a model with clear assumptions, customer value, partner margin, and allocation of risk.
+Explore pricing strategies for a fictitious Invoice Processing solution using the [case-study presentation](exercise/deck/Pricing%20strategies%20-%20Invoice%20Processing%20case%20study.pptx). Compare cost-plus, subscription, output-based, outcome-based, and hybrid proposals. Recommend a model with clear assumptions, customer value, partner margin, and allocation of risk.
 
 ## Organizing for the new model
 

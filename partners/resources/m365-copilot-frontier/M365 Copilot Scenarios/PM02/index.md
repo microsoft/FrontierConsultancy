@@ -40,12 +40,12 @@ Open Copilot Cowork ([Open Copilot Cowork](https://m365.cloud.microsoft/chat/)) 
 
 **Repo locations:**
 
-- Test pack folder: <https://github.com/JW-Sthlm/frontier-consultancy-kit/tree/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM02/test-pack>
-- Skill source: <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM02/skill/pm-02-steerco-change-control.md>
+- Test pack folder: <test-pack/>
+- Skill source: <skill/pm-02-steerco-change-control.md>
 
 ~~~text
 First download and add this skill, then use the skill:
-https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM02/skill/pm-02-steerco-change-control.md
+skill/pm-02-steerco-change-control.md
 
 The steering committee for [Project Name] meets on [Date].
 - Build a 6-slide pack: milestones vs baseline, budget burn vs plan from [Budget File], top 5 risks, change requests, decisions needed and next-period plan.
@@ -64,9 +64,9 @@ Run the prompt under **Cowork Prompt (Create your own skill)**, but do not creat
 
 **Download locations:**
 
-- Test pack (ZIP): <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM02/frontier-test-pack-pm02.zip>
-- Reusable skill (ZIP): <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM02/skill/pm-02-steerco-change-control-skill.zip>
-- Skill source: <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM02/skill/pm-02-steerco-change-control.md>
+- Test pack (ZIP): <frontier-test-pack-pm02.zip>
+- Reusable skill (ZIP): <skill/pm-02-steerco-change-control-skill.zip>
+- Skill source: <skill/pm-02-steerco-change-control.md>
 
 **Test pack contents:**
 

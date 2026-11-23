@@ -42,12 +42,12 @@ Open Copilot Cowork ([Open Copilot Cowork](https://m365.cloud.microsoft/chat/)) 
 
 **Repo locations:**
 
-- Test pack folder: <https://github.com/JW-Sthlm/frontier-consultancy-kit/tree/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/SA02/test-pack>
-- Skill source: <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/SA02/skill/sa-02-fit-gap-estimate.md>
+- Test pack folder: <test-pack/>
+- Skill source: <skill/sa-02-fit-gap-estimate.md>
 
 ~~~text
 First download and add this skill, then use the skill:
-https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/SA02/skill/sa-02-fit-gap-estimate.md
+skill/sa-02-fit-gap-estimate.md
 
 Take the requirements list in [Requirements File] for [Customer Name].
 - Classify each requirement as Standard, Configuration, Extension (Power Platform / plug-in / X++), Integration, Report or Gap, with a short rationale.
@@ -68,9 +68,9 @@ Run the prompt under **Cowork Prompt (Create your own skill)**, but do not creat
 
 **Download locations:**
 
-- Test pack (ZIP): <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/SA02/frontier-test-pack-sa02.zip>
-- Reusable skill (ZIP): <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/SA02/skill/sa-02-fit-gap-estimate-skill.zip>
-- Skill source: <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/SA02/skill/sa-02-fit-gap-estimate.md>
+- Test pack (ZIP): <frontier-test-pack-sa02.zip>
+- Reusable skill (ZIP): <skill/sa-02-fit-gap-estimate-skill.zip>
+- Skill source: <skill/sa-02-fit-gap-estimate.md>
 
 **Test pack contents:**
 

@@ -42,12 +42,12 @@ Open Copilot Cowork ([Open Copilot Cowork](https://m365.cloud.microsoft/chat/)) 
 
 **Repo locations:**
 
-- Test pack folder: <https://github.com/JW-Sthlm/frontier-consultancy-kit/tree/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM01/test-pack>
-- Skill source: <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM01/skill/pm-01-weekly-status-raid.md>
+- Test pack folder: <test-pack/>
+- Skill source: <skill/pm-01-weekly-status-raid.md>
 
 ~~~text
 First download and add this skill, then use the skill:
-https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM01/skill/pm-01-weekly-status-raid.md
+skill/pm-01-weekly-status-raid.md
 
 Every [Friday at 14:00], prepare the status for [Project Name].
 - Read this week's project channel, emails tagged [Project Code], meeting transcripts and the backlog in [Azure DevOps / Planner].
@@ -68,9 +68,9 @@ Run the prompt under **Cowork Prompt (Create your own skill)**, but do not creat
 
 **Download locations:**
 
-- Test pack (ZIP): <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM01/frontier-test-pack-pm01.zip>
-- Reusable skill (ZIP): <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM01/skill/pm-01-weekly-status-raid-skill.zip>
-- Skill source: <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM01/skill/pm-01-weekly-status-raid.md>
+- Test pack (ZIP): <frontier-test-pack-pm01.zip>
+- Reusable skill (ZIP): <skill/pm-01-weekly-status-raid-skill.zip>
+- Skill source: <skill/pm-01-weekly-status-raid.md>
 
 **Test pack contents:**
 

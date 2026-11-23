@@ -24,7 +24,7 @@ It will not replace your judgement. Good. That is the point.
 
 ### 1. Open the skill file
 
-The skill is a single file: [SKILL.md on GitHub](https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/skills/copilot-skill-deck-maker/SKILL.md). Open it and copy the raw contents.
+The skill is a single file: [SKILL.md on GitHub](SKILL.md). Open it and copy the raw contents.
 
 ### 2. Save it into your Copilot skills folder
 

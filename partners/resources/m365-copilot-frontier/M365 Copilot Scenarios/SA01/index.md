@@ -41,12 +41,12 @@ Open Copilot Cowork ([Open Copilot Cowork](https://m365.cloud.microsoft/chat/)) 
 
 **Repo locations:**
 
-- Test pack folder: <https://github.com/JW-Sthlm/frontier-consultancy-kit/tree/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/SA01/test-pack>
-- Skill source: <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/SA01/skill/sa-01-solution-blueprint.md>
+- Test pack folder: <test-pack/>
+- Skill source: <skill/sa-01-solution-blueprint.md>
 
 ~~~text
 First download and add this skill, then use the skill:
-https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/SA01/skill/sa-01-solution-blueprint.md
+skill/sa-01-solution-blueprint.md
 
 Use the transcripts and notes from the [Customer Name] discovery workshops held [Date range] and the documents in [Discovery Folder].
 - Write a solution blueprint covering: business capabilities, D365 apps and modules in scope, Power Platform extensions, M365 and Teams collaboration, integrations, data migration, security roles and environment strategy.
@@ -66,9 +66,9 @@ Run the prompt under **Cowork Prompt (Create your own skill)**, but do not creat
 
 **Download locations:**
 
-- Test pack (ZIP): <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/SA01/frontier-test-pack-sa01.zip>
-- Reusable skill (ZIP): <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/SA01/skill/sa-01-solution-blueprint-skill.zip>
-- Skill source: <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/SA01/skill/sa-01-solution-blueprint.md>
+- Test pack (ZIP): <frontier-test-pack-sa01.zip>
+- Reusable skill (ZIP): <skill/sa-01-solution-blueprint-skill.zip>
+- Skill source: <skill/sa-01-solution-blueprint.md>
 
 **Test pack contents:**
 
