@@ -2,7 +2,7 @@
 
 **This is the only file you need open during the workshop.** Twenty minutes. Three steps. You stay in Copilot CLI the entire time.
 
-If you have not done the environment setup yet, stop. Open [`BEFORE-WORKSHOP.md`](BEFORE-WORKSHOP.md) first. If you skipped it and you are reading this in the room, use the Codespaces fallback: **[click here](https://codespaces.new/JW-Sthlm/frontier-consultancy-kit?quickstart=1)** to spin up a prepared browser environment, ~90 seconds.
+If you have not done the environment setup yet, stop. Open [`BEFORE-WORKSHOP.md`](BEFORE-WORKSHOP.md) first. If you skipped it and you are reading this in the room, use the Codespaces fallback: open this repository's **Code → Codespaces** menu to spin up a prepared browser environment, ~90 seconds.
 
 ---
 
@@ -72,9 +72,8 @@ You see a `>` prompt. This is where the workshop happens for the next 25 minutes
 ```
 I'm starting an AI workshop exercise. Please do the following for me:
 
-1. Clone this repo to a sensible folder on my machine:
-   https://github.com/JW-Sthlm/frontier-consultancy-kit
-   You pick the folder. Tell me the full path when done.
+1. Clone this repository using its current GitHub URL to a sensible folder
+   on my machine. You pick the folder. Tell me the full path when done.
 
 2. Change into the `caip/exercise/` subfolder of the clone, so everything
    you do next happens there. That is where `README.md`, `client/`, and
@@ -284,7 +283,7 @@ Two moves. The first gets you feedback today. The second is where the value actu
 **1. Share it now for feedback.** Put your result where I can react to it:
 
 - Drop it in the workshop chat, **or**
-- Share it through your workshop channel, or open a [GitHub issue](https://github.com/JW-Sthlm/frontier-consultancy-kit/issues) with a public repo link and two lines on what it does.
+- Share it through your workshop channel, or open an issue from this repository's Issues tab with a public repo link and two lines on what it does.
 
 I will read these and come back to you. Half the value is a second pair of eyes on whether the pattern is right.
 
@@ -297,7 +296,7 @@ I will read these and come back to you. Half the value is a second pair of eyes 
 Strip anything client-confidential before you share anything. This is a *method*, not a deliverable. Nothing real or sensitive in the repo.
 
 > [!IMPORTANT]
-> 📸 **Gateway 4, the exam.** Post your result in the workshop chat, or open a [GitHub issue](https://github.com/JW-Sthlm/frontier-consultancy-kit/issues) with the **public repo link** or a **screenshot of your skill running** on safe example inputs. This is your exam piece. It shows you did not just use an agent, you built something you and your team will reuse. If you got here, you are ahead of most of the room. 🤩
+> 📸 **Gateway 4, the exam.** Post your result in the workshop chat, or open an issue from this repository's Issues tab with the **public repo link** or a **screenshot of your skill running** on safe example inputs. This is your exam piece. It shows you did not just use an agent, you built something you and your team will reuse. If you got here, you are ahead of most of the room. 🤩
 
 ### Why this matters
 

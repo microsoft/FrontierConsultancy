@@ -11,7 +11,7 @@
 | **Day before** | [`BEFORE-WORKSHOP.md`](BEFORE-WORKSHOP.md) - five prereq checks, ~20 minutes |
 | **In the room** | [`IN-WORKSHOP.md`](IN-WORKSHOP.md) - the three-step exercise, ~25 minutes |
 
-No time to prep? Use the Codespaces fallback: **[Open the exercise in a Codespace →](https://codespaces.new/JW-Sthlm/frontier-consultancy-kit?quickstart=1)** Browser tab, no installs, ~90 seconds to a working terminal with the workshop file open.
+No time to prep? Use the Codespaces fallback: open this repository's **Code → Codespaces** menu to start a browser-based terminal. No installs; it takes about 90 seconds to open with the workshop file ready.
 
 ---
 
@@ -31,9 +31,9 @@ The brief, the meeting notes, and the template all live in this repo under [`cli
 
 ## Workshop context
 
-- **[CAIP track landing](https://jw-sthlm.github.io/frontier-consultancy-kit/caip/)** - overview of the track.
-- **[Workshop deck (HTML)](https://jw-sthlm.github.io/frontier-consultancy-kit/caip/presentation/)** - the slides you saw, press `P` for presenter view.
-- **[Frontier one-pager](https://jw-sthlm.github.io/frontier-consultancy-kit/partners/overview/)** - the motion in a single page.
+- **[CAIP track landing](../)** - overview of the track.
+- **[Workshop deck (HTML)](../presentation/)** - the slides you saw, press `P` for presenter view.
+- **[Frontier one-pager](../../partners/overview/)** - the motion in a single page.
 
 ---
 

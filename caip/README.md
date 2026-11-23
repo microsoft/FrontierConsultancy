@@ -4,7 +4,7 @@ Hands-on workshop for Azure / Cloud and AI Platform partners. The idea: AI-first
 
 ## Watch the deck
 
-The HTML deck is served live: [jw-sthlm.github.io/frontier-consultancy-kit/caip/presentation/](https://jw-sthlm.github.io/frontier-consultancy-kit/caip/presentation/). Arrow keys to navigate, `f` for full screen.
+The HTML deck is served live: [CAIP presentation](presentation/). Arrow keys to navigate, `f` for full screen.
 
 ## Run the exercise
 

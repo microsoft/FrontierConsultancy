@@ -2,7 +2,7 @@
 
 Twenty minutes the day before, on your own laptop. A short typed setup to get the CLI running, then everything else is plain English. The goal is a working setup you keep using after the workshop, so we try the simple install first and only fall back if we have to.
 
-> **Aim for a local setup.** Run Part A on your own laptop, about 15 minutes. That leaves you with a working environment you keep after the workshop, which is the whole point. If the install will not go (a locked-down laptop, usually), a one-click [Codespace](https://codespaces.new/JW-Sthlm/frontier-consultancy-kit?quickstart=1) is your safety net, and step 2 walks you to it. One catch worth knowing up front: the Codespace lives in a browser tab, so it leaves nothing on your machine afterward. That is why it is the last resort, not the first.
+> **Aim for a local setup.** Run Part A on your own laptop, about 15 minutes. That leaves you with a working environment you keep after the workshop, which is the whole point. If the install will not go (a locked-down laptop, usually), a one-click Codespace launched from this repository's Code menu is your safety net, and step 2 walks you to it. One catch worth knowing up front: the Codespace lives in a browser tab, so it leaves nothing on your machine afterward. That is why it is the last resort, not the first.
 
 This page is **only about getting your environment ready.** The actual exercise lives in [`IN-WORKSHOP.md`](IN-WORKSHOP.md). Do not read that one yet.
 
@@ -55,7 +55,7 @@ npm install -g @github/copilot
 
 That covers Windows, Mac, and Linux. (More installers are in [GitHub's docs](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli) if you want them.)
 
-**Still stuck after that?** Now, and only now, reach for the Codespace. [Open the exercise in a Codespace.](https://codespaces.new/JW-Sthlm/frontier-consultancy-kit?quickstart=1) It runs in the cloud with the CLI already installed, so you can do the whole workshop from a browser tab. The reason it is the last rung: it leaves nothing on your own laptop, so you would start over after the workshop. Locked down by IT? Take this rung today, then sort the local install with IT later.
+**Still stuck after that?** Now, and only now, reach for the Codespace. Open this repository's **Code** menu, select **Codespaces**, and create a Codespace. It runs in the cloud with the CLI already installed, so you can do the whole workshop from a browser tab. The reason it is the last rung: it leaves nothing on your own laptop, so you would start over after the workshop. Locked down by IT? Take this rung today, then sort the local install with IT later.
 
 ### 3. Launch it · terminal
 

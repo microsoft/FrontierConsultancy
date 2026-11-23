@@ -17,7 +17,7 @@ navigation_numbering: true
 
 **This is the only page you need open during the workshop.** Twenty-five minutes. Three steps. You stay in Copilot CLI the entire time.
 
-If you have not done the environment setup yet, stop. Open the [Before the workshop](https://aka.ms/ws?src=gh:JW-Sthlm/frontier-consultancy-kit/main/caip/exercise/moaw/setup/) workshop first. If you skipped it and you are reading this in the room, use the Codespaces fallback: **[click here](https://codespaces.new/JW-Sthlm/frontier-consultancy-kit?quickstart=1)** to spin up a prepared browser environment, ~90 seconds.
+If you have not done the environment setup yet, stop. Open the [Before the workshop](setup/) workshop first. If you skipped it and you are reading this in the room, use the Codespaces fallback: open this repository's **Code → Codespaces** menu to spin up a prepared browser environment, ~90 seconds.
 
 ---
 
@@ -57,7 +57,7 @@ You have 15 minutes before your next call with Ingrid. Use Copilot + the Microso
 Read this now, before you start, so you know the path when something breaks. Something usually does, and that is fine. Getting unstuck is part of the muscle.
 
 1. **Ask Copilot CLI itself.** Paste the error. Ask *"what does this mean, and how do I fix it?"* Copilot is right there. Using it to unstick itself is the muscle we are training.
-2. **Check the [FAQ](https://aka.ms/ws/page?src=gh:JW-Sthlm/frontier-consultancy-kit/main/caip/exercise/FAQ.md).** The top twenty failure modes are documented with one-line fixes.
+2. **Check the [FAQ](../FAQ.md).** The top twenty failure modes are documented with one-line fixes.
 3. **Ask a neighbour or the facilitator.** Last resort. Save it for the genuinely weird stuff.
 
 ---
@@ -83,9 +83,8 @@ You see a `>` prompt. This is where the workshop happens for the next 25 minutes
 ```
 I'm starting an AI workshop exercise. Please do the following for me:
 
-1. Clone this repo to a sensible folder on my machine:
-   https://github.com/JW-Sthlm/frontier-consultancy-kit
-   You pick the folder. Tell me the full path when done.
+1. Clone this repository using its current GitHub URL to a sensible folder
+   on my machine. You pick the folder. Tell me the full path when done.
 
 2. Change into the `caip/exercise/` subfolder of the clone, so everything
    you do next happens there. That is where `README.md`, `client/`, and
@@ -159,7 +158,7 @@ When Copilot finishes, look at `brief.md`. Either ask Copilot to show it:
 show me brief.md
 ```
 
-...or open the folder in VS Code if you prefer a markdown preview. See the [VS Code helper](https://aka.ms/ws/page?src=gh:JW-Sthlm/frontier-consultancy-kit/main/caip/exercise/help-vscode.md) for the two-minute setup.
+...or open the folder in VS Code if you prefer a markdown preview. See the [VS Code helper](../help-vscode.md) for the two-minute setup.
 
 > 📸 **Gateway 2, the brief.** Screenshot Ingrid's answer, can Nordwind just use ChatGPT or not, and drop it in the chat. Quick gut check for the group: did grounding it in Learn actually change the answer versus plain ChatGPT?
 
@@ -191,8 +190,8 @@ AI-first delivery is not "generate and ship". It is "generate, critique, sharpen
 **Showcase round.** If there is time, one or two of you walk the room through your brief, start to finish, about two minutes each. Not a polished pitch. Just show what your agent produced and the one thing that surprised you. This is the debrief, and it is where the good ideas spread.
 
 - **Compare `brief.md` with your neighbour.** What did Learn MCP add beyond baseline ChatGPT? That contrast is the lesson.
-- **Got time and a scratch GitHub repo?** Go to the [GitHub issue stretch](https://aka.ms/ws/page?src=gh:JW-Sthlm/frontier-consultancy-kit/main/caip/exercise/stretch-github-issue.md). It ships the brief as a real issue.
-- **Got an Azure subscription?** Go to the [Azure grounding stretch](https://aka.ms/ws/page?src=gh:JW-Sthlm/frontier-consultancy-kit/main/caip/exercise/stretch-azure-grounding.md). It grounds the brief in your actual cloud footprint.
+- **Got time and a scratch GitHub repo?** Go to the [GitHub issue stretch](../stretch-github-issue.md). It ships the brief as a real issue.
+- **Got an Azure subscription?** Go to the [Azure grounding stretch](../stretch-azure-grounding.md). It grounds the brief in your actual cloud footprint.
 - **Still hungry? Go for the Boss Level.** The **optional stretch** on the next page is the advanced path: build a Copilot skill for a task you actually do every week, then share it. Hardest tier, biggest payoff, the one thing you keep. This is where the high scores are.
 
 Do not jump to the stretch tiers if the core is not done. A good brief beats a half-finished stretch.
@@ -292,7 +291,7 @@ Two moves. The first gets you feedback today. The second is where the value actu
 **1. Share it now for feedback.** Put your result where I can react to it:
 
 - Drop it in the workshop chat, **or**
-- Share it through your workshop channel, or open a [GitHub issue](https://github.com/JW-Sthlm/frontier-consultancy-kit/issues) with a public repo link and two lines on what it does.
+- Share it through your workshop channel, or open an issue from this repository's Issues tab with a public repo link and two lines on what it does.
 
 I will read these and come back to you. Half the value is a second pair of eyes on whether the pattern is right.
 
@@ -304,7 +303,7 @@ I will read these and come back to you. Half the value is a second pair of eyes 
 
 Strip anything client-confidential before you share anything. This is a *method*, not a deliverable. Nothing real or sensitive in the repo.
 
-> 📸 **Gateway 4, the exam.** Post your result in the workshop chat, or open a [GitHub issue](https://github.com/JW-Sthlm/frontier-consultancy-kit/issues) with the **public repo link** or a **screenshot of your skill running** on safe example inputs. This is your exam piece. It shows you did not just use an agent, you built something you and your team will reuse. If you got here, you are ahead of most of the room. 🤩
+> 📸 **Gateway 4, the exam.** Post your result in the workshop chat, or open an issue from this repository's Issues tab with the **public repo link** or a **screenshot of your skill running** on safe example inputs. This is your exam piece. It shows you did not just use an agent, you built something you and your team will reuse. If you got here, you are ahead of most of the room. 🤩
 
 ## Why this matters
 

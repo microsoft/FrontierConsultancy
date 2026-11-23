@@ -41,12 +41,12 @@ Open Copilot Cowork ([Open Copilot Cowork](https://m365.cloud.microsoft/chat/)) 
 
 **Repo locations:**
 
-- Test pack folder: <https://github.com/JW-Sthlm/frontier-consultancy-kit/tree/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/M36501/test-pack>
-- Skill source: <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/M36501/skill/m365-01-copilot-readiness.md>
+- Test pack folder: <test-pack/>
+- Skill source: <skill/m365-01-copilot-readiness.md>
 
 ~~~text
 First download and add this skill, then use the skill:
-https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/M36501/skill/m365-01-copilot-readiness.md
+skill/m365-01-copilot-readiness.md
 
 For [Customer Name], use the assessment data in [Readiness Folder] and our workshop notes.
 - Score readiness across licensing, identity, data governance, SharePoint oversharing, Teams and change management.
@@ -66,9 +66,9 @@ Run the prompt under **Cowork Prompt (Create your own skill)**, but do not creat
 
 **Download locations:**
 
-- Test pack (ZIP): <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/M36501/frontier-test-pack-m36501.zip>
-- Reusable skill (ZIP): <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/M36501/skill/m365-01-copilot-readiness-skill.zip>
-- Skill source: <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/M36501/skill/m365-01-copilot-readiness.md>
+- Test pack (ZIP): <frontier-test-pack-m36501.zip>
+- Reusable skill (ZIP): <skill/m365-01-copilot-readiness-skill.zip>
+- Skill source: <skill/m365-01-copilot-readiness.md>
 
 **Test pack contents:**
 

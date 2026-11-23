@@ -42,12 +42,12 @@ Open Copilot Cowork ([Open Copilot Cowork](https://m365.cloud.microsoft/chat/)) 
 
 **Repo locations:**
 
-- Test pack folder: <https://github.com/JW-Sthlm/frontier-consultancy-kit/tree/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/RFP02/test-pack>
-- Skill source: <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/RFP02/skill/rfp-02-orals-demo-script.md>
+- Test pack folder: <test-pack/>
+- Skill source: <skill/rfp-02-orals-demo-script.md>
 
 ~~~text
 First download and add this skill, then use the skill:
-https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/RFP02/skill/rfp-02-orals-demo-script.md
+skill/rfp-02-orals-demo-script.md
 
 We are shortlisted for [Customer Name]. Orals are on [Date].
 - Read the evaluation criteria in [RFP Folder] and our discovery notes and emails from the last [4 weeks].
@@ -68,9 +68,9 @@ Run the prompt under **Cowork Prompt (Create your own skill)**, but do not creat
 
 **Download locations:**
 
-- Test pack (ZIP): <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/RFP02/frontier-test-pack-rfp02.zip>
-- Reusable skill (ZIP): <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/RFP02/skill/rfp-02-orals-demo-script-skill.zip>
-- Skill source: <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/RFP02/skill/rfp-02-orals-demo-script.md>
+- Test pack (ZIP): <frontier-test-pack-rfp02.zip>
+- Reusable skill (ZIP): <skill/rfp-02-orals-demo-script-skill.zip>
+- Skill source: <skill/rfp-02-orals-demo-script.md>
 
 **Test pack contents:**
 

@@ -475,7 +475,7 @@ window.DEMO_SPEC = {
     h1: "First deal pays. <span class=\"amber\">The IP compounds.</span>",
     sub: "Same skill, your niche, any announcement wave. Ignite is next.",
     share: {
-      url: "jw-sthlm.github.io/frontier-consultancy-kit",
+      url: (() => { const root = new URL("../../../", window.location.href); return root.host + root.pathname.replace(/\/$/, ""); })(),
       headline: "find-your-gold prompts \u00b7 free on the partner site",
       label: "Grab the pack"
     }

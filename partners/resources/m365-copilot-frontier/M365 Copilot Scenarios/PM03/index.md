@@ -42,12 +42,12 @@ Open Copilot Cowork ([Open Copilot Cowork](https://m365.cloud.microsoft/chat/)) 
 
 **Repo locations:**
 
-- Test pack folder: <https://github.com/JW-Sthlm/frontier-consultancy-kit/tree/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM03/test-pack>
-- Skill source: <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM03/skill/pm-03-meeting-flow-scheduled.md>
+- Test pack folder: <test-pack/>
+- Skill source: <skill/pm-03-meeting-flow-scheduled.md>
 
 ~~~text
 First download and add this skill, then use the skill:
-https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM03/skill/pm-03-meeting-flow-scheduled.md
+skill/pm-03-meeting-flow-scheduled.md
 
 Set up scheduled Cowork tasks for [Project Name] that do the following:
 - 24 hours before any meeting tagged [Project Code]: draft an agenda from open actions, RAID items and the last minutes, and post it in the meeting chat.
@@ -68,9 +68,9 @@ Run the prompt under **Cowork Prompt (Create your own skill)**, but do not creat
 
 **Download locations:**
 
-- Test pack (ZIP): <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM03/frontier-test-pack-pm03.zip>
-- Reusable skill (ZIP): <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM03/skill/pm-03-meeting-flow-scheduled-skill.zip>
-- Skill source: <https://github.com/JW-Sthlm/frontier-consultancy-kit/blob/main/partners/resources/m365-copilot-frontier/M365%20Copilot%20Scenarios/PM03/skill/pm-03-meeting-flow-scheduled.md>
+- Test pack (ZIP): <frontier-test-pack-pm03.zip>
+- Reusable skill (ZIP): <skill/pm-03-meeting-flow-scheduled-skill.zip>
+- Skill source: <skill/pm-03-meeting-flow-scheduled.md>
 
 **Test pack contents:**
 

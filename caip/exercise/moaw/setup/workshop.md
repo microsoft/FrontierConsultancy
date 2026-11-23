@@ -17,9 +17,9 @@ navigation_numbering: true
 
 Twenty minutes the day before, on your own laptop. A short typed setup to get the CLI running, then everything else is plain English. The goal is a working setup you keep using after the workshop, so we try the simple install first and only fall back if we have to.
 
-> **Aim for a local setup.** Run Part A on your own laptop, about 15 minutes. That leaves you with a working environment you keep after the workshop, which is the whole point. If the install will not go (a locked-down laptop, usually), a one-click [Codespace](https://codespaces.new/JW-Sthlm/frontier-consultancy-kit?quickstart=1) is your safety net, and step 2 walks you to it. One catch worth knowing up front: the Codespace lives in a browser tab, so it leaves nothing on your machine afterward. That is why it is the last resort, not the first.
+> **Aim for a local setup.** Run Part A on your own laptop, about 15 minutes. That leaves you with a working environment you keep after the workshop, which is the whole point. If the install will not go (a locked-down laptop, usually), a one-click Codespace launched from this repository's Code menu is your safety net, and step 2 walks you to it. One catch worth knowing up front: the Codespace lives in a browser tab, so it leaves nothing on your machine afterward. That is why it is the last resort, not the first.
 
-This page is **only about getting your environment ready.** The actual exercise is the [In-workshop exercise](https://aka.ms/ws?src=gh:JW-Sthlm/frontier-consultancy-kit/main/caip/exercise/moaw/). Do not open that one yet.
+This page is **only about getting your environment ready.** The actual exercise is the [In-workshop exercise](../). Do not open that one yet.
 
 > **A note on IT access.** If your work laptop blocks the install, that is useful signal worth raising with IT. You do not need to sort it out before the workshop. Use the Codespaces path on the day, get the full experience, then have the access conversation with IT on your own time.
 
@@ -42,7 +42,7 @@ A terminal is just a window where you type a line and read what comes back. Copy
 
 Open [`github.com/settings/copilot`](https://github.com/settings/copilot). You should see *Copilot Pro*, *Copilot Business*, or *Copilot Enterprise* marked **Active**. Any of the three works.
 
-No Copilot? The [no-account helper](https://aka.ms/ws/page?src=gh:JW-Sthlm/frontier-consultancy-kit/main/caip/exercise/help-no-account.md) gets you a free 30-day Pro trial in two minutes.
+No Copilot? The [no-account helper](../../help-no-account.md) gets you a free 30-day Pro trial in two minutes.
 
 ## 2. Install Copilot CLI (terminal)
 
@@ -70,7 +70,7 @@ npm install -g @github/copilot
 
 That covers Windows, Mac, and Linux. (More installers are in [GitHub's docs](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli) if you want them.)
 
-**Still stuck after that?** Now, and only now, reach for the Codespace. [Open the exercise in a Codespace.](https://codespaces.new/JW-Sthlm/frontier-consultancy-kit?quickstart=1) It runs in the cloud with the CLI already installed, so you can do the whole workshop from a browser tab. The reason it is the last rung: it leaves nothing on your own laptop, so you would start over after the workshop. Locked down by IT? Take this rung today, then sort the local install with IT later.
+**Still stuck after that?** Now, and only now, reach for the Codespace. Open this repository's **Code** menu, select **Codespaces**, and create a Codespace. It runs in the cloud with the CLI already installed, so you can do the whole workshop from a browser tab. The reason it is the last rung: it leaves nothing on your own laptop, so you would start over after the workshop. Locked down by IT? Take this rung today, then sort the local install with IT later.
 
 ## 3. Launch it (terminal)
 
@@ -136,7 +136,7 @@ Open VS Code, find the Coach icon in the sidebar. If you have used AI in VS Code
 
 If the ladder in step 2 sent you here, this is what you get: a full terminal in a browser tab, the CLI already installed, the workshop file open. It runs in the cloud, so your laptop's locks do not apply. Same experience as local, not a stripped-down one. Click the link, wait about 90 seconds, you land in a working terminal. Free on a personal GitHub account, 60 hours a month, and this workshop uses a fraction of that.
 
-It is the last rung for one reason: it lives in the browser, so nothing stays on your laptop afterward. Use it to get through the day, then have the install conversation with IT so you end up with a local setup too. See the [Codespaces helper](https://aka.ms/ws/page?src=gh:JW-Sthlm/frontier-consultancy-kit/main/caip/exercise/help-codespaces.md) for the detail.
+It is the last rung for one reason: it lives in the browser, so nothing stays on your laptop afterward. Use it to get through the day, then have the install conversation with IT so you end up with a local setup too. See the [Codespaces helper](../../help-codespaces.md) for the detail.
 
 ## Reading this guide while you work in the Codespace
 
@@ -157,4 +157,4 @@ Either way, nothing about MOAW gets installed in the Codespace. It is just a web
 
 The **core** uses only the Microsoft Learn MCP. That endpoint is public, needs no token, and works in nearly every enterprise. The **stretch tiers** add a GitHub MCP (your own PAT) and an Azure MCP (your own `az login`). If either is locked down on your laptop, skip the stretch. The core alone is the workshop.
 
-When you sit down in the room, open the [In-workshop exercise](https://aka.ms/ws?src=gh:JW-Sthlm/frontier-consultancy-kit/main/caip/exercise/moaw/).
+When you sit down in the room, open the [In-workshop exercise](../).

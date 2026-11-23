@@ -7,13 +7,10 @@ These materials help partners understand the program, prepare for a session, and
 ## Workshop tracks
 
 | Track | Focus | Material |
-|---|---|---|
+| --- | --- | --- |
 | CAIP | Cloud and AI platform delivery | [Landing page](caip/) and [exercise kit](caip/exercise/) |
-| AIBS | AI Business Solutions and Dynamics 365 | [Landing page](aibs/) and [exercise kit](aibs/dynamics/exercise/) |
-| Security | Early public workshop concepts | [Landing page](security/) |
+| AIBS | Power Platform and Dynamics 365 | [Landing page](aibs/) and [exercise kit](aibs/dynamics/exercise/) |
 | Partner resources | Cross-track overview and starter examples | [Partner page](partners/) |
-
-The public site is available at [jw-sthlm.github.io/frontier-consultancy-kit](https://jw-sthlm.github.io/frontier-consultancy-kit/).
 
 ## Run the workshop
 
