@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT license.
+
 (function () {
   function getRepositoryUrl() {
     var host = window.location.hostname.toLowerCase();

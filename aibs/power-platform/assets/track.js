@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT license.
+
 'use strict';
 
 const search = document.querySelector('#exercise-search');

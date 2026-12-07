@@ -16,14 +16,20 @@ These materials help partners understand the program, prepare for a session, and
 
 Frontier Consultancy is a Microsoft-led program for partners. Contact the Microsoft partner team you work with or [Johan Wallquist on LinkedIn](https://www.linkedin.com/in/johanwallquist/) if your organization wants to participate.
 
-The source code and documentation are available under the [MIT License](LICENSE).
+## License
+
+Project documentation and other written content, including text in web pages, are licensed under [CC BY-SA 4.0](LICENSE); project code, including HTML markup, stylesheets, and scripts, is licensed under the [MIT License](LICENSE-CODE). Third-party materials retain their own licenses and attribution requirements; see [NOTICE](NOTICE). The third-party inventory and rights review are not yet complete.
 
 ## Questions and contributions
 
-Use [GitHub Issues](https://github.com/microsoft/FrontierConsultancy/issues) for questions, corrections, and suggested improvements. Do not include customer information, credentials, or other sensitive data in an issue.
+Use [GitHub Issues](https://github.com/microsoft/FrontierConsultancy/issues) for questions, corrections, and suggested improvements. Do not include customer information, credentials, or other sensitive data in an issue. See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution instructions and the Microsoft Contributor License Agreement.
+
+This project follows the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/).
 
 ## Public-release and security note
 
 Everything committed here should be safe for a public repository. If you find a credential, private link, personal path, confidential document, or other accidental disclosure, do not open a public issue. Follow [SECURITY.md](SECURITY.md) and report it privately.
+
+Microsoft employees can consult the [open source release guidance](https://docs.opensource.microsoft.com/content/releasing/index.html), [security guidance](https://docs.opensource.microsoft.com/content/releasing/security.html), and [release checklist](https://docs.opensource.microsoft.com/releasing/release-checklist.html).
 
 This is community-maintained workshop material, not official Microsoft product documentation. Validate product behavior, licensing, and security requirements against current official documentation before using the examples in production.
