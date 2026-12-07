@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT license.
+
 (() => {
   const toggle = document.querySelector("[data-theme-toggle]");
   const updateToggle = () => {

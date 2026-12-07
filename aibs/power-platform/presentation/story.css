@@ -1,3 +1,6 @@
+/* Copyright (c) Microsoft Corporation.
+   Licensed under the MIT license. */
+
 .slide h1, .slide h2 { max-width: 29ch; }
 .story-figure { margin: 28px 0; }
 figcaption, .visual-reading { font-size: 15px; color: var(--fg-soft); margin-top: 18px; max-width: 90ch; }
