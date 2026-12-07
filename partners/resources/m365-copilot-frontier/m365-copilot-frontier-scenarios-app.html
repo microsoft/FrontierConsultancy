@@ -1,29 +1,25 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-fc-theme>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>M365 Copilot Scenario Navigator | Frontier Consultancy</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../frontier-theme.css">
   <style>
     :root {
       color-scheme: dark;
-      --bg: #07080a;
-      --panel: #111318;
-      --card: #111318;
-      --elevated: #191c23;
-      --text: #f0f1f3;
-      --muted: #a5a9b4;
-      --accent: #22d3ee;
-      --accent-strong: #22d3ee;
-      --border: #30343e;
-      --ok: #a78bfa;
-      --pink: #f472b6;
-      --aurora: linear-gradient(135deg, var(--accent), var(--ok) 50%, var(--pink));
-      --font: 'Inter', 'Segoe UI', sans-serif;
-      --display: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+      --bg: var(--fc-bg);
+      --panel: var(--fc-surface);
+      --card: var(--fc-surface);
+      --elevated: var(--fc-surface-soft);
+      --text: var(--fc-text);
+      --muted: var(--fc-text-muted);
+      --accent: var(--fc-accent);
+      --accent-strong: var(--fc-accent);
+      --border: var(--fc-border);
+      --ok: var(--fc-accent);
+      --font: var(--fc-font);
+      --display: var(--fc-display);
     }
     * { box-sizing: border-box; }
     body {
@@ -212,7 +208,7 @@
     .skip-link:focus { top: 8px; }
     .topnav { max-width: 1180px; margin: 0 auto; padding: 24px; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
     .brand { font: 800 18px var(--display); color: var(--text); text-decoration: none; }
-    .brand span, .hero h1 span { background: var(--aurora); background-clip: text; -webkit-background-clip: text; color: transparent; }
+    .brand span, .hero h1 span { color: var(--fc-accent); }
     .topnav nav { display: flex; flex-wrap: wrap; gap: 24px; font-size: 13px; }
     .topnav nav a { color: var(--muted); text-decoration: none; }
     .topnav nav a:hover { color: var(--text); }
