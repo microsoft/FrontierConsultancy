@@ -1,3 +1,5 @@
+@import url("../../../partners/frontier-theme.css");
+
 /* Frontier AIBS visual language, scoped to the Power Platform sub-track. */
 :root {
   color-scheme: dark;
@@ -15,6 +17,21 @@
   --aurora: linear-gradient(135deg, var(--cyan), var(--purple) 50%, var(--pink));
   --font: 'Inter', 'Segoe UI', sans-serif;
   --display: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+}
+html[data-fc-theme] {
+  --bg: var(--fc-bg);
+  --bg-card: var(--fc-surface);
+  --bg-elevated: var(--fc-surface-soft);
+  --fg: var(--fc-text);
+  --fg-soft: var(--fc-text-soft);
+  --fg-weak: var(--fc-text-muted);
+  --line: var(--fc-border);
+  --cyan: var(--fc-accent);
+  --purple: var(--fc-accent);
+  --pink: var(--fc-pink);
+  --warning: var(--fc-warning);
+  --font: var(--fc-font);
+  --display: var(--fc-display);
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 2rem; }
