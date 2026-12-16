@@ -91,4 +91,4 @@ Folder: **Frontier Test Pack** (see `test-pack.md` › PM 01). Summary: ZAV-HZN 
 - **Demo mode:** fictitious Zava data – files in *Demo data* above; filled prompt and checks in `test-pack.md` › PM 01.
 
 ---
-Last reviewed: October 2026 · Owner: Lorette Roos
+Last reviewed: October 2026 · Owner: Mira Veldan

@@ -78,4 +78,4 @@ Folder: **Frontier Test Pack** (see `test-pack.md` › M365 01). Summary: Zava M
 - **Demo mode:** fictitious Zava data – files in *Demo data* above; filled prompt and checks in `test-pack.md` › M365 01.
 
 ---
-Last reviewed: October 2026 · Owner: Lorette Roos
+Last reviewed: October 2026 · Owner: Mira Veldan
