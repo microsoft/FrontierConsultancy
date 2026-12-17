@@ -85,4 +85,4 @@ Folder: **Frontier Test Pack** (see `test-pack.md` › RFP 02). Summary: Zava RF
 - **Demo mode:** fictitious Zava data – files in *Demo data* above; filled prompt and checks in `test-pack.md` › RFP 02.
 
 ---
-Last reviewed: October 2026 · Owner: Lorette Roos
+Last reviewed: October 2026 · Owner: Mira Veldan

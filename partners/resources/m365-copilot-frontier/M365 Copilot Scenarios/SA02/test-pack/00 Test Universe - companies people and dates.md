@@ -5,7 +5,7 @@ Currency AED. Today = Monday 19 Oct 2026 (Dubai, UTC+4). British spelling.
 
 ## The consulting partner (us)
 Frontier Consulting – Microsoft D365 & M365 partner, Dubai Internet City. Domain frontierconsulting.example
-- Lorette Roos – Practice Lead, Business Applications (the tester; owner of all scenarios)
+- Mira Veldan – Practice Lead, Business Applications (the tester; owner of all scenarios)
 - Sara Haddad – Bid Manager
 - Omar Khalil – Lead Solution Architect (CE + Power Platform)
 - James Okafor – F&O Solution Architect / Finance lead
