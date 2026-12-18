@@ -76,7 +76,7 @@ Packages practice IP: a proven prompt, templates, and checks saved as a reusable
 | PM 03 — Project and meeting management flow with scheduled Cowork tasks | Project Manager | Yes |  | Yes | Meeting Rhythm |
 | M365 01 — M365 Copilot readiness and adoption plan | Change & Adoption Lead | Yes |  | Yes | Copilot Readiness |
 
-RFP 01 uses the [Copilot Cowork RFP exercise](M365%20Copilot%20Scenarios/RFP01/rfp-exercise.md) and [Cowork setup guide](M365%20Copilot%20Scenarios/RFP01/rfp-setup-overview.md). Its FC RFP Processing plugin and source are in `RFP01/cowork-plugin/`, and the four-file Zava D365 Commerce source pack is in `RFP01/test-pack/`. Cowork keeps the wiki and review state in a shared OneDrive or SharePoint folder.
+RFP 01 uses the [Copilot Cowork RFP exercise](M365%20Copilot%20Scenarios/RFP01/rfp-exercise.md) and [Cowork setup guide](M365%20Copilot%20Scenarios/RFP01/rfp-setup-overview.md). Its FC RFP Processing plugin and source are in `RFP01/cowork-plugin/`, and the four-file Zava D365 Commerce source pack is in `RFP01/test-pack/`. Cowork keeps the wiki and review state in a shared OneDrive or SharePoint folder. The original Scout exercise and skill remain separate in the Dynamics lane.
 
 #### Who uses each scenario (Slide 5)
 

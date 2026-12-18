@@ -20,4 +20,4 @@ You are a solution architect with 15 minutes before a call with Nordwind Aerospa
 
 ## Track owner
 
-Johan Wallquist. Ping him if you find something broken or want a topic covered.
+Juan Manuel Servera Bondroit ([juanserv@microsoft.com](mailto:juanserv@microsoft.com)). Ping him if you find something broken or want a topic covered.

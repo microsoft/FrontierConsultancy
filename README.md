@@ -14,7 +14,7 @@ These materials help partners understand the program, prepare for a session, and
 
 ## Run the workshop
 
-Frontier Consultancy is a Microsoft-led program for partners. Contact the Microsoft partner team you work with or [Johan Wallquist on LinkedIn](https://www.linkedin.com/in/johanwallquist/) if your organization wants to participate.
+Frontier Consultancy is a Microsoft-led program for partners. Contact the Microsoft partner team you work with or [Juan Manuel Servera Bondroit](mailto:juanserv@microsoft.com) if your organization wants to participate.
 
 ## License
 

@@ -32,3 +32,4 @@ You work in **VS Code with GitHub Copilot Chat in agent mode**, using the D365 E
 Stuck on prereqs? Open [erp-setup-overview.md](erp-setup-overview.md) and work through the six checks, or ask your facilitator.
 
 Stuck in the exercise? Ask Copilot first. Paste the error, ask "what does this mean and how do I fix it". Using Copilot to unstick itself is the muscle you are training.
+
