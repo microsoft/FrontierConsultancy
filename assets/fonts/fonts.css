@@ -1,0 +1,40 @@
+/*
+ * Self-hosted web fonts for Frontier Consultancy pages.
+ * Replaces Google Fonts (fonts.googleapis.com / fonts.gstatic.com) so every
+ * page loads fonts from this site only (SDL: External Web Resources must use
+ * an approved source location).
+ *
+ * Variable fonts (one file covers all weights), Latin subset, from the
+ * Fontsource "variable" packages. Licence: SIL Open Font License 1.1, see
+ * the *-OFL.txt files in this folder. Run get-fonts.ps1 to (re)download them.
+ *
+ * If a file is missing, browsers fall back to the next font in each page's
+ * font-family list, so pages keep working without any external request.
+ */
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('inter-latin-wght-normal.woff2') format('woff2-variations'),
+       url('inter-latin-wght-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url('plus-jakarta-sans-latin-wght-normal.woff2') format('woff2-variations'),
+       url('plus-jakarta-sans-latin-wght-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 800;
+  src: url('jetbrains-mono-latin-wght-normal.woff2') format('woff2-variations'),
+       url('jetbrains-mono-latin-wght-normal.woff2') format('woff2');
+}
