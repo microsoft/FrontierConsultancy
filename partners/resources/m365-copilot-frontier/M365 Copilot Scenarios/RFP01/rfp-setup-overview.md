@@ -2,8 +2,6 @@
 
 This is the prep page for the **RFP processing exercise in Copilot Cowork**. Allow about 20 minutes on your own machine the day before. If all checks pass, you walk in and start working. The exercise uses the **FC RFP Processing Cowork plugin**, a shared OneDrive or SharePoint folder, the Microsoft Learn MCP connector bundled with the plugin, and the Zava sample RFP.
 
-> Looking for the original Microsoft Scout setup? Use [rfp-scout-setup.md](../../../../../aibs/dynamics/exercise/rfp-setup-overview.md) in the Dynamics lane.
-
 [Exercise](rfp-exercise.md) | [Scenario navigator](../../m365-copilot-frontier-scenarios-app.html)
 
 ## New to Copilot Cowork?
@@ -110,4 +108,4 @@ The skill records those assignments in `wiki/review-board.md` and the working ag
 
 Bring the account and machine you used for these checks. Have the shared folder link and reviewer names ready.
 
-Open [rfp-exercise.md](rfp-exercise.md) and begin. The original Scout exercise remains available in the [Dynamics lane](../../../../../aibs/dynamics/exercise/rfp-exercise.md).
+Open [rfp-exercise.md](rfp-exercise.md) and begin.
