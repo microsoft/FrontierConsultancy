@@ -19,21 +19,15 @@ Always use a **relative** path. The site runs on GitHub Pages under a sub-path, 
 
 ## Getting or refreshing the font files
 
-From the repo clone, run:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\assets\fonts\get-fonts.ps1
-```
-
-The script does three things:
-1. Downloads the font files and their licences.
-2. Points any page still using Google Fonts to `fonts.css`.
-3. Reports any Google Fonts reference that remains.
-
-It is safe to run again.
+Retrieve the Latin variable WOFF2 files and their licences from the pinned
+Fontsource packages listed above. Replace the corresponding files here,
+retain their copyright and licence notices, and update the package versions
+in this file and the root `NOTICE` when upgrading. Verify that every page and
+the CAIP deck's embedded demos still load the local stylesheet. There is no
+font refresh script in this repository.
 
 ## Rule for new pages
 
 Do not add `fonts.googleapis.com`, `fonts.gstatic.com` or any other external font, script or stylesheet URL. Put the file in the repo instead.
 
-**Note on the CAIP deck:** `caip/presentation/index.html` inlines the demo pages into `srcdoc` iframes. The inlined copies use the deck's own relative path (`../../assets/fonts/fonts.css`). If the demos are re-inlined with `build-demos.py`, check that this path is kept.
+**Note on the CAIP deck:** `caip/presentation/index.html` inlines demo pages into `srcdoc` iframes. Keep the inline copies in sync when editing the demo pages. Their stylesheet URL is relative to the deck (`../../assets/fonts/fonts.css`), not to the standalone demo files.

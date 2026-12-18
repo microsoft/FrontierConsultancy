@@ -3,4 +3,10 @@ Third-party notices
 
 The repository's third-party material has not yet been comprehensively inventoried. Before release, identify each included third-party component, its copyright and license terms, and any required notices here; retain notices and licenses already supplied with that material. Review material embedded in documents and archives as well as code and images.
 
-Some pages reference external services or assets, including Google Fonts. Remotely served resources are not necessarily included in this repository; their respective terms and privacy practices apply. Review their use separately.
+Bundled fonts (Latin variable WOFF2 files):
+
+- Inter, Copyright 2016 The Inter Project Authors; Fontsource package @fontsource-variable/inter 5.3.2. Licensed under the SIL Open Font License 1.1; see assets/fonts/inter-OFL.txt. Source: https://github.com/rsms/inter
+- Plus Jakarta Sans, Copyright 2020 The Plus Jakarta Sans Project Authors; Fontsource package @fontsource-variable/plus-jakarta-sans 5.3.1. Licensed under the SIL Open Font License 1.1; see assets/fonts/plus-jakarta-sans-OFL.txt. Source: https://github.com/tokotype/PlusJakartaSans
+- JetBrains Mono, Copyright 2020 The JetBrains Mono Project Authors; Fontsource package @fontsource-variable/jetbrains-mono 5.3.1. Licensed under the SIL Open Font License 1.1; see assets/fonts/jetbrains-mono-OFL.txt. Source: https://github.com/JetBrains/JetBrainsMono
+
+Some pages reference external services or assets. Remotely served resources are not necessarily included in this repository; their respective terms and privacy practices apply. Review their use separately.
