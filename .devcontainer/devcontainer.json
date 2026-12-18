@@ -6,7 +6,7 @@
   },
   "onCreateCommand": "npm install -g @github/copilot",
   "remoteUser": "node",
-  "workspaceFolder": "/workspaces/frontier-consultancy-kit/caip/exercise",
+  "workspaceFolder": "/workspaces/frontierconsultancy/caip/exercise",
   "hostRequirements": {
     "cpus": 2,
     "memory": "4gb"
