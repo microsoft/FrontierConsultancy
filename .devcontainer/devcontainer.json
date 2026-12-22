@@ -1,11 +1,14 @@
 {
   "name": "Frontier Consultancy CAIP exercise",
-  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-20",
+  "image": "mcr.microsoft.com/devcontainers/base:bookworm",
   "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "lts"
+    },
     "ghcr.io/devcontainers/features/github-cli:1": {}
   },
-  "onCreateCommand": "npm install -g @github/copilot",
-  "remoteUser": "node",
+  "onCreateCommand": "npm install -g @github/copilot@latest",
+  "remoteUser": "vscode",
   "workspaceFolder": "/workspaces/frontierconsultancy/caip/exercise",
   "hostRequirements": {
     "cpus": 2,
